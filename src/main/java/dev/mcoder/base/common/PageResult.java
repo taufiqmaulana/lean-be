@@ -1,4 +1,4 @@
-package dev.mcoder.lean.common;
+package dev.mcoder.base.common;
 
 import io.quarkus.hibernate.orm.panache.PanacheQuery;
 import io.quarkus.panache.common.Sort;

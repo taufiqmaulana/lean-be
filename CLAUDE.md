@@ -1,13 +1,13 @@
 # Backend Code Guidelines
 
-Stack: Java 21, Quarkus 4 (REST + Jackson), Hibernate ORM with Panache, PostgreSQL. Base package: `dev.mcoder.lean`.
+Stack: Java 21, Quarkus 4 (REST + Jackson), Hibernate ORM with Panache, PostgreSQL. Base package: `dev.mcoder.base`.
 
 The goal is code that is **lean, readable, and direct**. Write the simplest thing that works. Add an abstraction only when there is real duplication or a real need, not because one might appear later.
 
 ## 1. Structure: package by feature
 
 ```
-dev.mcoder.lean
+dev.mcoder.base
 ├── order/
 │   ├── Order.java            // entity + its queries
 │   ├── OrderResource.java    // HTTP endpoints

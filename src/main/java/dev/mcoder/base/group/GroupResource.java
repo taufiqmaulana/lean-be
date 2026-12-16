@@ -1,7 +1,7 @@
-package dev.mcoder.lean.group;
+package dev.mcoder.base.group;
 
-import dev.mcoder.lean.common.PageResult;
-import dev.mcoder.lean.common.Where;
+import dev.mcoder.base.common.PageResult;
+import dev.mcoder.base.common.Where;
 import jakarta.annotation.security.RolesAllowed;
 import jakarta.transaction.Transactional;
 import jakarta.ws.rs.BadRequestException;

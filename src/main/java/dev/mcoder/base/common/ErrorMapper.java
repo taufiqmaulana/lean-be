@@ -1,4 +1,4 @@
-package dev.mcoder.lean.common;
+package dev.mcoder.base.common;
 
 import jakarta.ws.rs.WebApplicationException;
 import jakarta.ws.rs.core.MediaType;

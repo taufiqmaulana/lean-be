@@ -1,7 +1,7 @@
-package dev.mcoder.lean.session;
+package dev.mcoder.base.session;
 
-import dev.mcoder.lean.permission.AppPermission;
-import dev.mcoder.lean.user.AppUser;
+import dev.mcoder.base.permission.AppPermission;
+import dev.mcoder.base.user.AppUser;
 import io.quarkus.elytron.security.common.BcryptUtil;
 import io.quarkus.security.Authenticated;
 import io.quarkus.security.identity.SecurityIdentity;

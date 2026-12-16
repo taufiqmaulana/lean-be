@@ -1,9 +1,9 @@
-package dev.mcoder.lean.role;
+package dev.mcoder.base.role;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import com.fasterxml.jackson.annotation.JsonProperty;
-import dev.mcoder.lean.common.AuditedEntity;
-import dev.mcoder.lean.permission.AppPermission;
+import dev.mcoder.base.common.AuditedEntity;
+import dev.mcoder.base.permission.AppPermission;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.JoinColumn;

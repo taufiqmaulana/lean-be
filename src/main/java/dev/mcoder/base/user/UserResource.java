@@ -1,9 +1,9 @@
-package dev.mcoder.lean.user;
+package dev.mcoder.base.user;
 
-import dev.mcoder.lean.common.PageResult;
-import dev.mcoder.lean.common.Where;
-import dev.mcoder.lean.group.AppGroup;
-import dev.mcoder.lean.role.AppRole;
+import dev.mcoder.base.common.PageResult;
+import dev.mcoder.base.common.Where;
+import dev.mcoder.base.group.AppGroup;
+import dev.mcoder.base.role.AppRole;
 import io.quarkus.elytron.security.common.BcryptUtil;
 import io.quarkus.security.identity.SecurityIdentity;
 import jakarta.annotation.security.RolesAllowed;

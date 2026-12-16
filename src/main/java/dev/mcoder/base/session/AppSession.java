@@ -1,9 +1,9 @@
-package dev.mcoder.lean.session;
+package dev.mcoder.base.session;
 
 import com.fasterxml.jackson.annotation.JsonIgnore;
 import com.fasterxml.jackson.annotation.JsonProperty;
-import dev.mcoder.lean.common.AuditedEntity;
-import dev.mcoder.lean.user.AppUser;
+import dev.mcoder.base.common.AuditedEntity;
+import dev.mcoder.base.user.AppUser;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.FetchType;

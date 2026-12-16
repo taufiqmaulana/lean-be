@@ -1,4 +1,4 @@
-package dev.mcoder.lean.common;
+package dev.mcoder.base.common;
 
 import java.util.ArrayList;
 import java.util.HashMap;

@@ -1,8 +1,8 @@
-package dev.mcoder.lean.role;
+package dev.mcoder.base.role;
 
-import dev.mcoder.lean.common.PageResult;
-import dev.mcoder.lean.common.Where;
-import dev.mcoder.lean.permission.AppPermission;
+import dev.mcoder.base.common.PageResult;
+import dev.mcoder.base.common.Where;
+import dev.mcoder.base.permission.AppPermission;
 import jakarta.annotation.security.RolesAllowed;
 import jakarta.transaction.Transactional;
 import jakarta.ws.rs.ClientErrorException;

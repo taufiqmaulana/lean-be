@@ -1,4 +1,4 @@
-package dev.mcoder.lean;
+package dev.mcoder.base;
 
 import static io.restassured.RestAssured.given;
 import static org.hamcrest.Matchers.containsInAnyOrder;

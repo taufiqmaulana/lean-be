@@ -1,4 +1,4 @@
-package dev.mcoder.lean.session;
+package dev.mcoder.base.session;
 
 import io.quarkus.narayana.jta.QuarkusTransaction;
 import io.quarkus.security.AuthenticationFailedException;

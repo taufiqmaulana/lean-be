@@ -1,7 +1,7 @@
-package dev.mcoder.lean.user;
+package dev.mcoder.base.user;
 
-import dev.mcoder.lean.permission.AppPermission;
-import dev.mcoder.lean.role.AppRole;
+import dev.mcoder.base.permission.AppPermission;
+import dev.mcoder.base.role.AppRole;
 import io.quarkus.elytron.security.common.BcryptUtil;
 import io.quarkus.logging.Log;
 import io.quarkus.runtime.StartupEvent;
